@@ -1,0 +1,610 @@
+<!-- ===========================
+FULL PREMIUM FISH MARKET WEBSITE
+=========================== -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fishari_Project</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <a href="#" class="logo">
+            <i class="fas fa-fish"></i> Fishari<span>.</span>
+        </a>
+
+        <input type="checkbox" id="menu-bar">
+        <label for="menu-bar" class="fas fa-bars menu-icon"></label>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart-icon" id="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count-header">0</span>
+        </div>
+
+        <a href="https://wa.me/919999999999" class="order-btn">
+            <i class="fab fa-whatsapp"> </i> For More Details
+        </a>
+
+
+    </header>
+
+    <!-- ================= HOME ================= -->
+
+    <section class="home" id="home">
+
+        <div class="hero-content">
+
+            <span class="small-text">100% Fresh Daily Stock</span>
+
+            <h1>Fresh Fish Delivered Daily</h1>
+
+            <p>
+                Premium Sea Fish • River Fish • Hygienic Cutting • Fast Home Delivery • Best Price
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="btn">Shop Now</a>
+                <a href="#contact" class="btn btn2">Contact Us</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about" id="about">
+
+        <h2 class="title">Why Choose Our Fishari?</h2>
+
+        <div class="about-wrap">
+
+            <!-- LEFT IMAGE -->
+            <div class="about-image">
+
+                <div class="img-box">
+                    <img src="./background/Left_up.jpg" alt="Fresh Fish">
+                </div>
+
+                <div class="img-box">
+                    <img src="./background/Left_down.jpg" alt="Sea Fish">
+                </div>
+
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="about-content">
+
+                <span class="about-tag">Trusted Since 2010</span>
+
+                <h3>
+                    Premium Fish Seller <span>For Fresh Seafood Lovers</span>
+                </h3>
+
+                <p>
+                    We provide top-quality fresh fish directly from trusted suppliers every morning.
+                    Every order is carefully selected, hygienically cleaned and packed with care.
+                </p>
+
+                <p>
+                    Families, hotels, restaurants and seafood lovers trust us for our freshness,
+                    honest pricing, clean cutting service and quick home delivery.
+                </p>
+
+                <!-- FEATURES -->
+                <div class="features">
+
+                    <div class="feature-box">
+                        <i class="fas fa-fish"></i>
+                        <div>
+                            <h4>Fresh Stock Daily</h4>
+                            <span>Morning fresh arrivals</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <i class="fas fa-truck"></i>
+                        <div>
+                            <h4>Fast Delivery</h4>
+                            <span>Quick doorstep service</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <i class="fas fa-cut"></i>
+                        <div>
+                            <h4>Clean Cutting</h4>
+                            <span>Neat hygienic cutting</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <i class="fas fa-star"></i>
+                        <div>
+                            <h4>Premium Quality</h4>
+                            <span>Best grade seafood</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products" id="products">
+
+        <h2 class="title">Today's Fresh Fish</h2>
+
+        <div class="grid">
+
+            <div class="fish-card">
+                <img src="./images/Baasa.jpg">
+
+                <div class="overlay">
+                    <h3>Baasa</h3>
+                    <p>₹220 / KG</p>
+                    <span>Fresh river fish stock available</span>
+
+                    <div class="cart-controls">
+                        <input type="number" min="1" value="1" class="qty">
+
+                        <button class="add-to-cart" data-name="Baasa" data-price="220">
+                            Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fish-card">
+                <img src="./images/Rohu.jpg">
+                <div class="overlay">
+                    <h3>Rohu</h3>
+                    <p>₹260 / KG</p>
+                    <span>Perfect for curry</span>
+
+                    <div class="cart-controls">
+                        <input type="number" min="1" value="1" class="qty">
+
+                        <button class="add-to-cart" data-name="Rohu" data-price="260">
+                            Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fish-card">
+                <img src="./images/Boal.jpg">
+                <div class="overlay">
+                    <h3>Boal</h3>
+                    <p>₹500 / KG</p>
+                    <span>Fresh jumbo prawns</span>
+
+                    <div class="cart-controls">
+                        <input type="number" min="1" value="1" class="qty">
+
+                        <button class="add-to-cart" data-name="Boal" data-price="500">
+                            Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fish-card">
+                <img src="./images/Pomfret.jpg">
+                <div class="overlay">
+                    <h3>Pomfret</h3>
+                    <p>₹650 / KG</p>
+                    <span>Premium sea fish</span>
+
+                    <div class="cart-controls">
+                        <input type="number" min="1" value="1" class="qty">
+
+                        <button class="add-to-cart" data-name="Pomfret" data-price="650">
+                            Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fish-card">
+                <img src="./images/Topse.jpg">
+                <div class="overlay">
+                    <h3>Topse</h3>
+                    <p>₹950 / KG</p>
+                    <span>Today's special stock</span>
+
+                    <div class="cart-controls">
+                        <input type="number" min="1" value="1" class="qty">
+
+                        <button class="add-to-cart" data-name="Topse" data-price="950">
+                            Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ================= MORE FISH ================= -->
+
+        <h2 class="title more-gap">More Fish Collection</h2>
+
+        <div class="grid">
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Bhetki.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Bhetki</h3>
+                        <div class="price">₹550</div>
+                        <div class="kg">Per KG</div>
+                        <p>Fresh ocean tuna rich in protein.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Bhetki" data-price="550">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Koi.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Koi</h3>
+                        <div class="price">₹850</div>
+                        <div class="kg">Per KG</div>
+                        <p>Imported premium salmon.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Koi" data-price="850">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Bata.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Bata</h3>
+                        <div class="price">₹700</div>
+                        <div class="kg">Per KG</div>
+                        <p>Fresh live crab available.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Bata" data-price="700">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Puti.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Puti</h3>
+                        <div class="price">₹620</div>
+                        <div class="kg">Per KG</div>
+                        <p>Best for fry and fillet.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Puti" data-price="620">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Chital.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Chital</h3>
+                        <div class="price">₹300</div>
+                        <div class="kg">Per KG</div>
+                        <p>Healthy sea fish.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Chital" data-price="300">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Tengra.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Tengra</h3>
+                        <div class="price">₹550</div>
+                        <div class="kg">Per KG</div>
+                        <p>Fresh ocean tuna rich in protein.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Tengra" data-price="550">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Crab.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Crab</h3>
+                        <div class="price">₹850</div>
+                        <div class="kg">Per KG</div>
+                        <p>Imported premium salmon.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Crab" data-price="850">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Pabda.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Pabda</h3>
+                        <div class="price">₹700</div>
+                        <div class="kg">Per KG</div>
+                        <p>Fresh live crab available.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Pabda" data-price="700">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Chara_Pona.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Chara Pona</h3>
+                        <div class="price">₹620</div>
+                        <div class="kg">Per KG</div>
+                        <p>Best for fry and fillet.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Chara_Pona" data-price="620">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="front">
+                        <img src="./images/Prawn.jpg">
+                    </div>
+                    <div class="back">
+                        <h3>Prawns</h3>
+                        <div class="price">₹300</div>
+                        <div class="kg">Per KG</div>
+                        <p>Healthy sea fish.</p>
+
+                        <div class="cart-controls">
+                            <input type="number" min="1" value="1" class="qty">
+
+                            <button class="add-to-cart" data-name="Prawns" data-price="300">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+
+    <section class="reviews" id="reviews">
+
+        <h2 class="title">Customer Reviews</h2>
+
+        <div class="review-row">
+
+            <div class="review-card">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg">
+                <h4>Rahul</h4>
+                <p>⭐⭐⭐⭐⭐</p>
+                <span>Very fresh fish and fast delivery.</span>
+            </div>
+
+            <div class="review-card">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg">
+                <h4>Priya</h4>
+                <p>⭐⭐⭐⭐⭐</p>
+                <span>Excellent cutting service.</span>
+            </div>
+
+            <div class="review-card">
+                <img src="https://randomuser.me/api/portraits/men/52.jpg">
+                <h4>Amit</h4>
+                <p>⭐⭐⭐⭐⭐</p>
+                <span>Best rates in market.</span>
+            </div>
+
+            <div class="review-card">
+                <img src="https://randomuser.me/api/portraits/women/65.jpg">
+                <h4>Sneha</h4>
+                <p>⭐⭐⭐⭐⭐</p>
+                <span>Weekly customer since months.</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="title">Contact Us</h2>
+
+        <div class="contact-wrap">
+
+            <form>
+
+                <input type="text" placeholder="Your Name">
+                <input type="tel" placeholder="Phone Number">
+                <input type="email" placeholder="Email Address">
+                <textarea placeholder="Your Message"></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+            <div class="contact-image">
+                <img src="./background/background_down.jpg" alt="Contact Us">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#products">Products</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact Details</h3>
+                <a href="tel:+919999999999">+91 99999 99999</a>
+                <a href="mailto:Fishari2010@gmail.com">Fishari2010@gmail.com</a>
+                <a href="#">Open: 7AM - 10PM</a>
+            </div>
+
+            <div>
+                <h3>Shop Address</h3>
+                <a href="#">Bally Fish Market</a>
+                <a href="#">Near GT Road</a>
+                <a href="#">West Bengal, India</a>
+            </div>
+
+        </div>
+
+        <p class="copy">© 2010 Fishari | All Rights Reserved</p>
+
+    </footer>
+
+    <div class="cart-box" id="cart-box">
+
+        <h3>🛒 Your Cart</h3>
+        <ul id="cart-items"></ul>
+        <h4>Total: ₹<span id="cart-total">0</span></h4>
+        <button id="clear-cart">Clear Cart</button>
+
+        <button id="send-whatsapp">
+            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+        </button>
+    </div>
+
+    <!-- FLOATING CART BUTTON for mobie version -->
+    <div class="cart-fab" id="cart-fab">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count-fab">0</span>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
